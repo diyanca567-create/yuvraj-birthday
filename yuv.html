@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+
+<title>Happy Birthday Yuvrajjj</title>
+
+<!-- Roboto Condensed Font -->
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:'Roboto Condensed', sans-serif;
+background:repeating-radial-gradient(circle at center,#3cc7ff 0,#3cc7ff 40px,#fff 40px,#fff 80px);
+text-align:center;
+overflow-x:hidden;
+}
+
+/* PAGES */
+
+.page{
+display:none;
+min-height:100vh;
+padding:60px 20px;
+}
+
+.active{
+display:block;
+}
+
+/* TITLE */
+
+.title{
+font-size:70px;
+font-weight:700;
+color:#ffcc00;
+text-shadow:
+4px 4px 0 #000,
+8px 8px 0 #ff66cc;
+}
+
+/* BUTTONS */
+
+button{
+font-family:'Roboto Condensed', sans-serif;
+padding:14px 28px;
+border:none;
+border-radius:30px;
+font-size:18px;
+background:#ff66cc;
+color:white;
+cursor:pointer;
+margin:15px;
+box-shadow:5px 5px 0 #000;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+/* FLOATING ICONS */
+
+.smiley{
+position:absolute;
+font-size:40px;
+animation:float 6s infinite ease-in-out;
+}
+
+@keyframes float{
+0%{transform:translateY(0)}
+50%{transform:translateY(-20px)}
+100%{transform:translateY(0)}
+}
+
+/* PHOTO FRAMES */
+
+.frames{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.frame{
+background:white;
+padding:12px;
+border:5px solid black;
+border-radius:10px;
+width:260px;
+box-shadow:8px 8px 0 #ff66cc;
+}
+
+.frame img{
+width:100%;
+border-radius:6px;
+}
+
+/* LETTERS */
+
+.letters{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+margin-top:40px;
+}
+
+.letter{
+width:240px;
+height:170px;
+position:relative;
+cursor:pointer;
+}
+
+/* Envelope Image */
+
+.letter img{
+width:100%;
+height:100%;
+object-fit:cover;
+border:4px solid black;
+border-radius:10px;
+box-shadow:6px 6px 0 #ff66cc;
+}
+
+/* Paper */
+
+.paper{
+position:absolute;
+top:0;
+left:0;
+right:0;
+bottom:0;
+background:white;
+padding:15px;
+border-radius:10px;
+overflow:auto;
+opacity:0;
+transition:0.4s;
+font-size:14px;
+border:4px solid black;
+box-shadow:6px 6px 0 #ff66cc;
+}
+
+.letter:hover .paper{
+opacity:1;
+}
+
+/* NAVBAR */
+
+.navbar{
+position:fixed;
+bottom:0;
+width:100%;
+background:white;
+padding:10px;
+border-top:4px solid black;
+}
+
+.navbar button{
+font-size:14px;
+padding:8px 16px;
+}
+
+.finalMessage{
+font-size:30px;
+font-weight:700;
+color:#ff2da0;
+text-shadow:3px 3px white;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- FLOATING ICONS -->
+
+<div class="smiley" style="top:80px; left:50px;">😊</div>
+<div class="smiley" style="top:200px; right:70px;">☁️</div>
+<div class="smiley" style="top:350px; left:120px;">⭐</div>
+
+<!-- HOME -->
+
+<div class="page active" id="home">
+
+<div class="title">
+Happy Birthday<br>Yuvrajjj
+</div>
+
+<button onclick="showPage('memories')">
+Click here to stay in Christ
+</button>
+
+</div>
+
+<!-- MEMORIES -->
+
+<div class="page" id="memories">
+
+<h2>Christ Memories</h2>
+
+<div class="frames">
+
+<div class="frame">
+<img src="1.jpeg">
+</div>
+
+<div class="frame">
+<img src="2.jpeg">
+</div>
+
+<div class="frame">
+<img src="3.jpeg">
+</div>
+
+</div>
+
+<h3>you were literally always there</h3>
+
+<button onclick="showPage('letters')">
+picture abhi bakhi hai --->
+</button>
+
+</div>
+
+<!-- LETTER PAGE -->
+
+<div class="page" id="letters">
+
+<h2>Letters 💌</h2>
+
+<div class="letters">
+
+<!-- LETTER 1 -->
+
+<div class="letter">
+<img src="envelope.png">
+<div class="paper">
+Yuvraj, my cutie patootie, wishing you the happiest birthday!
+
+I still remember secretly wishing you wouldn’t get into Xavier’s so you wouldn’t have to leave us but honestly it turned out to be the best thing for you.
+
+Even though you’re hundreds of kilometers away now, we still talk about you all the time and miss you.
+
+Love you so much ❤️  
+– Prajwal
+</div>
+</div>
+
+<!-- LETTER 2 -->
+
+<div class="letter">
+<img src="envelope.png">
+<div class="paper">
+Happy birthday yuvrajjj.
+
+You da OG one. We’re gonna make sure that Coorg trip happens.
+
+Hope you get your milkshakes when you want them unlike that day 😭
+
+– Diyanca
+</div>
+</div>
+
+<!-- LETTER 3 -->
+
+<div class="letter">
+<img src="envelope.png">
+<div class="paper">
+Happy Birthday, Yuvraj gang! ✨
+
+We all miss you a lot… The OG SIX would have been the most happening group in uni.
+
+See you soon in Coorg!
+
+– Uravi
+</div>
+</div>
+
+<!-- LETTER 4 -->
+
+<div class="letter">
+<img src="envelope.png">
+<div class="paper">
+Macha somehow your luck was good the first day we sat together.
+
+Those Christ days were golden.
+
+Happy birthday macha.
+
+– Varun
+</div>
+</div>
+
+<!-- LETTER 5 -->
+
+<div class="letter">
+<img src="envelope.png">
+<div class="paper">
+happy birthday gang  
+sorry I slept off
+
+– Sruthi
+</div>
+</div>
+
+</div>
+
+<button onclick="showPage('final')">
+Final Page
+</button>
+
+</div>
+
+<!-- FINAL PAGE -->
+
+<div class="page" id="final">
+
+<div class="finalMessage">
+We’re never letting go of you, so I guess you just gotta deal with our long distance friendship 😝
+<br><br>
+Happy birthday yuvviii
+</div>
+
+<button onclick="showPage('home')">
+Back to Home Page
+</button>
+
+</div>
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+<button onclick="showPage('home')">Home</button>
+<button onclick="showPage('memories')">Memories</button>
+<button onclick="showPage('letters')">Letters</button>
+<button onclick="showPage('final')">Final</button>
+</div>
+
+<script>
+
+function showPage(page){
+
+document.querySelectorAll(".page").forEach(p=>{
+p.classList.remove("active")
+})
+
+document.getElementById(page).classList.add("active")
+
+}
+
+</script>
+
+</body>
+</html>
